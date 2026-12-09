@@ -1,2 +1,2 @@
 # BootstrapTutorials
-These are my personal tutorials on BootStrap.
+These are my personal tutorials for bootstrap. 
